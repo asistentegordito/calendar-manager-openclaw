@@ -1,0 +1,5 @@
+{
+  "slug": "calendar-manager",
+  "version": "1.0.0",
+  "run": "python3 scripts/caldav_manager.py"
+}
